@@ -1,0 +1,32 @@
+# Credentials and secrets
+.env
+google-credentials.json
+*credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+output.log
+error.log
+
+# Old scripts with hardcoded credentials
+birthdayreminder.py
+#birthday_Reminder.py

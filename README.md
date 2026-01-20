@@ -112,7 +112,7 @@ The bot will:
 - The `.gitignore` file is configured to exclude sensitive files
 - Always use environment variables for credentials
 
-## 📝 Sample Output
+
 
 **When birthday found:**
 ```
@@ -128,7 +128,7 @@ The bot will:
 
 ## 👤 Author
 
-**Biodun Olaoye**
+**Biodun Adeniji**
 
 - LinkedIn: https://www.linkedin.com/in/biodun-adeniji-ab843a40/
 - GitHub: https://github.com/abbeykk
